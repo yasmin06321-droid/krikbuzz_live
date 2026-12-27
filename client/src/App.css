@@ -1,1 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f5f7;
+  color: #222;
+}
+
+.app {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+header {
+  background: #087f5b;
+  color: white;
+  padding: 25px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+header h1 {
+  margin-bottom: 8px;
+}
+
+.status {
+  margin: 20px 0;
+  padding: 12px;
+  background: white;
+  border-radius: 8px;
+}
+
+.scoreboard {
+  background: white;
+  padding: 25px;
+  text-align: center;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.scoreboard h2 {
+  color: #087f5b;
+  margin-bottom: 15px;
+}
+
+.scoreboard p {
+  margin: 10px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.features div {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  margin-top: 30px;
+  color: #666;
+}
+
+@media (max-width: 600px) {
+  .features {
+    grid-template-columns: 1fr;
+  }
+}
